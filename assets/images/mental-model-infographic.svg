@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 3220" width="900" height="3220" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Noto Sans CJK JP','Yu Gothic',Meiryo,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#E07A3F"/>
+    </marker>
+    <marker id="arrg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8A93A6"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="3220" fill="#FAF7F0"/>
+
+  <!-- ===== Header ===== -->
+  <rect width="900" height="250" fill="#1F2A44"/>
+  <text x="60" y="62" font-size="16" fill="#F2B84B" letter-spacing="6" font-weight="700">MENTAL MODEL</text>
+  <text x="60" y="122" font-size="56" fill="#FFFFFF" font-weight="800">メンタルモデル</text>
+  <text x="60" y="172" font-size="22" fill="#D6DCE8">頭の中にある「世界の小さな模型」。</text>
+  <text x="60" y="206" font-size="22" fill="#D6DCE8">それを動かして、説明し・予測し・判断する。</text>
+  <circle cx="790" cy="125" r="62" fill="none" stroke="#F2B84B" stroke-width="3"/>
+  <circle cx="790" cy="125" r="34" fill="none" stroke="#F2B84B" stroke-width="2" stroke-dasharray="4 5"/>
+  <circle cx="790" cy="125" r="10" fill="#F2B84B"/>
+
+  <!-- ===== 01 Timeline ===== -->
+  <circle cx="78" cy="302" r="20" fill="#E07A3F"/>
+  <text x="78" y="309" font-size="18" fill="#fff" font-weight="800" text-anchor="middle">01</text>
+  <text x="110" y="311" font-size="28" fill="#1F2A44" font-weight="800">いつ・誰が生んだのか</text>
+
+  <line x1="150" y1="360" x2="150" y2="990" stroke="#C9CFDB" stroke-width="3"/>
+
+  <!-- 1896 -->
+  <circle cx="150" cy="373" r="8" fill="#8A93A6"/>
+  <text x="128" y="380" font-size="22" fill="#8A93A6" font-weight="800" text-anchor="end">1896</text>
+  <text x="180" y="380" font-size="20" fill="#1F2A44" font-weight="700">C.S.パース（哲学者）<tspan font-size="15" fill="#8A93A6" font-weight="400">　前史</tspan></text>
+  <text x="180" y="408" font-size="17" fill="#555E70">推論とは頭の中の「図」を操作することだと考えた</text>
+
+  <!-- 1943 Craik -->
+  <rect x="168" y="445" width="684" height="112" rx="14" fill="#FFF1E6" stroke="#E07A3F" stroke-width="2"/>
+  <circle cx="150" cy="473" r="12" fill="#E07A3F"/>
+  <text x="128" y="480" font-size="24" fill="#E07A3F" font-weight="800" text-anchor="end">1943</text>
+  <text x="186" y="480" font-size="21" fill="#1F2A44" font-weight="800">ケネス・クレイク（英・心理学者）</text>
+  <rect x="690" y="458" width="146" height="30" rx="15" fill="#E07A3F"/>
+  <text x="763" y="479" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">★ 概念の生みの親</text>
+  <text x="186" y="511" font-size="17" fill="#555E70">著書『説明の本質』で、人は頭の中に現実の</text>
+  <text x="186" y="537" font-size="17" fill="#555E70">「小規模モデル」を持ち、行動の前に先を試すと提唱</text>
+
+  <!-- 1983 JL -->
+  <circle cx="150" cy="593" r="8" fill="#1F2A44"/>
+  <text x="128" y="600" font-size="22" fill="#1F2A44" font-weight="800" text-anchor="end">1983</text>
+  <text x="180" y="600" font-size="20" fill="#1F2A44" font-weight="700">P.N.ジョンソン＝レアード</text>
+  <text x="180" y="628" font-size="17" fill="#555E70">著書『Mental Models』で推論の理論として確立</text>
+
+  <!-- 1983 Gentner -->
+  <circle cx="150" cy="683" r="8" fill="#1F2A44"/>
+  <text x="128" y="690" font-size="22" fill="#1F2A44" font-weight="800" text-anchor="end">1983</text>
+  <text x="180" y="690" font-size="20" fill="#1F2A44" font-weight="700">ゲントナー＆スティーブンス編</text>
+  <text x="180" y="718" font-size="17" fill="#555E70">人は物理現象や機械をどう理解しているかを研究</text>
+
+  <!-- 1988 Norman -->
+  <circle cx="150" cy="773" r="8" fill="#1F2A44"/>
+  <text x="128" y="780" font-size="22" fill="#1F2A44" font-weight="800" text-anchor="end">1988</text>
+  <text x="180" y="780" font-size="20" fill="#1F2A44" font-weight="700">ドナルド・ノーマン</text>
+  <text x="180" y="808" font-size="17" fill="#555E70">『誰のためのデザイン？』でUX・デザイン界に普及</text>
+
+  <!-- 1990 Senge -->
+  <circle cx="150" cy="863" r="8" fill="#1F2A44"/>
+  <text x="128" y="870" font-size="22" fill="#1F2A44" font-weight="800" text-anchor="end">1990</text>
+  <text x="180" y="870" font-size="20" fill="#1F2A44" font-weight="700">ピーター・センゲ</text>
+  <text x="180" y="898" font-size="17" fill="#555E70">『学習する組織』で組織が学ぶための5本柱の一つに</text>
+
+  <!-- 1994 Munger -->
+  <circle cx="150" cy="953" r="8" fill="#1F2A44"/>
+  <text x="128" y="960" font-size="22" fill="#1F2A44" font-weight="800" text-anchor="end">1994</text>
+  <text x="180" y="960" font-size="20" fill="#1F2A44" font-weight="700">チャーリー・マンガー（投資家）</text>
+  <text x="180" y="988" font-size="17" fill="#555E70">「メンタルモデルの格子」講演で思考法として一般化</text>
+
+  <!-- ===== 02 Fields ===== -->
+  <circle cx="78" cy="1072" r="20" fill="#E07A3F"/>
+  <text x="78" y="1079" font-size="18" fill="#fff" font-weight="800" text-anchor="middle">02</text>
+  <text x="110" y="1081" font-size="28" fill="#1F2A44" font-weight="800">何の分野？</text>
+  <text x="60" y="1122" font-size="18" fill="#555E70">出発点は<tspan font-weight="700" fill="#1F2A44">心理学（認知心理学・認知科学）</tspan>。そこから各分野へ広がった</text>
+
+  <line x1="320" y1="1215" x2="280" y2="1182" stroke="#8A93A6" stroke-width="2"/>
+  <line x1="580" y1="1215" x2="620" y2="1182" stroke="#8A93A6" stroke-width="2"/>
+  <line x1="320" y1="1245" x2="280" y2="1292" stroke="#8A93A6" stroke-width="2"/>
+  <line x1="580" y1="1245" x2="620" y2="1292" stroke="#8A93A6" stroke-width="2"/>
+
+  <rect x="320" y="1195" width="260" height="70" rx="35" fill="#1F2A44"/>
+  <text x="450" y="1225" font-size="19" fill="#fff" font-weight="800" text-anchor="middle">認知心理学</text>
+  <text x="450" y="1250" font-size="15" fill="#F2B84B" text-anchor="middle">認知科学（ルーツ）</text>
+
+  <rect x="60" y="1150" width="220" height="64" rx="12" fill="#fff" stroke="#C9CFDB" stroke-width="2"/>
+  <text x="170" y="1177" font-size="18" fill="#1F2A44" font-weight="700" text-anchor="middle">HCI・UXデザイン</text>
+  <text x="170" y="1201" font-size="14" fill="#555E70" text-anchor="middle">使う人の理解に合わせる</text>
+
+  <rect x="620" y="1150" width="220" height="64" rx="12" fill="#fff" stroke="#C9CFDB" stroke-width="2"/>
+  <text x="730" y="1177" font-size="18" fill="#1F2A44" font-weight="700" text-anchor="middle">システム思考・経営</text>
+  <text x="730" y="1201" font-size="14" fill="#555E70" text-anchor="middle">組織の前提を見直す</text>
+
+  <rect x="60" y="1262" width="220" height="64" rx="12" fill="#fff" stroke="#C9CFDB" stroke-width="2"/>
+  <text x="170" y="1289" font-size="18" fill="#1F2A44" font-weight="700" text-anchor="middle">意思決定・投資</text>
+  <text x="170" y="1313" font-size="14" fill="#555E70" text-anchor="middle">複数のモデルで判断する</text>
+
+  <rect x="620" y="1262" width="220" height="64" rx="12" fill="#fff" stroke="#C9CFDB" stroke-width="2"/>
+  <text x="730" y="1289" font-size="18" fill="#1F2A44" font-weight="700" text-anchor="middle">教育・学習科学</text>
+  <text x="730" y="1313" font-size="14" fill="#555E70" text-anchor="middle">誤った思い込みを直す</text>
+
+  <!-- ===== 03 Completed state ===== -->
+  <circle cx="78" cy="1402" r="20" fill="#E07A3F"/>
+  <text x="78" y="1409" font-size="18" fill="#fff" font-weight="800" text-anchor="middle">03</text>
+  <text x="110" y="1411" font-size="28" fill="#1F2A44" font-weight="800">「できた状態」とは</text>
+  <text x="60" y="1450" font-size="18" fill="#555E70">知識を<tspan font-weight="700" fill="#1F2A44">覚えた</tspan>状態ではなく、頭の中で<tspan font-weight="700" fill="#E07A3F">「動かせる」</tspan>状態</text>
+
+  <g>
+    <rect x="60" y="1470" width="780" height="62" rx="12" fill="#fff" stroke="#E6E1D6"/>
+    <rect x="60" y="1470" width="8" height="62" rx="4" fill="#E07A3F"/>
+    <text x="92" y="1509" font-size="21" fill="#E07A3F" font-weight="800">説明できる</text>
+    <text x="250" y="1508" font-size="18" fill="#1F2A44">「なぜそうなるか」を因果で語れる</text>
+  </g>
+  <g>
+    <rect x="60" y="1546" width="780" height="62" rx="12" fill="#fff" stroke="#E6E1D6"/>
+    <rect x="60" y="1546" width="8" height="62" rx="4" fill="#E07A3F"/>
+    <text x="92" y="1585" font-size="21" fill="#E07A3F" font-weight="800">予測できる</text>
+    <text x="250" y="1584" font-size="18" fill="#1F2A44">「次に何が起きるか」が見える</text>
+  </g>
+  <g>
+    <rect x="60" y="1622" width="780" height="62" rx="12" fill="#fff" stroke="#E6E1D6"/>
+    <rect x="60" y="1622" width="8" height="62" rx="4" fill="#E07A3F"/>
+    <text x="92" y="1661" font-size="21" fill="#E07A3F" font-weight="800">試せる</text>
+    <text x="250" y="1660" font-size="18" fill="#1F2A44">「もし〜なら」を頭の中で実験できる</text>
+  </g>
+  <g>
+    <rect x="60" y="1698" width="780" height="62" rx="12" fill="#fff" stroke="#E6E1D6"/>
+    <rect x="60" y="1698" width="8" height="62" rx="4" fill="#E07A3F"/>
+    <text x="92" y="1737" font-size="21" fill="#E07A3F" font-weight="800">気づける</text>
+    <text x="250" y="1736" font-size="18" fill="#1F2A44">予想とのズレ（＝異常）にすぐ気づく</text>
+  </g>
+  <g>
+    <rect x="60" y="1774" width="780" height="62" rx="12" fill="#fff" stroke="#E6E1D6"/>
+    <rect x="60" y="1774" width="8" height="62" rx="4" fill="#E07A3F"/>
+    <text x="92" y="1813" font-size="21" fill="#E07A3F" font-weight="800">応用できる</text>
+    <text x="250" y="1812" font-size="18" fill="#1F2A44">初めての状況にも当てはめて考えられる</text>
+  </g>
+  <text x="60" y="1874" font-size="16" fill="#555E70">※ 完全である必要はない。ノーマンによれば、メンタルモデルは本来</text>
+  <text x="60" y="1900" font-size="16" fill="#555E70">　 不完全で、変わりやすく、簡略化されたもの。「使える」ことが大事。</text>
+
+  <!-- ===== 04 Process ===== -->
+  <circle cx="78" cy="1972" r="20" fill="#E07A3F"/>
+  <text x="78" y="1979" font-size="18" fill="#fff" font-weight="800" text-anchor="middle">04</text>
+  <text x="110" y="1981" font-size="28" fill="#1F2A44" font-weight="800">作られる過程（6ステップ）</text>
+
+  <g font-size="15">
+    <rect x="60" y="2010" width="620" height="52" rx="26" fill="#fff" stroke="#C9CFDB"/>
+    <circle cx="90" cy="2036" r="18" fill="#1F2A44"/><text x="90" y="2042" fill="#fff" font-weight="800" text-anchor="middle" font-size="17">1</text>
+    <text x="122" y="2043" font-size="19" fill="#1F2A44" font-weight="700">経験・観察する</text>
+    <text x="330" y="2042" fill="#555E70">実際に触る・見る・やってみる</text>
+
+    <rect x="60" y="2076" width="620" height="52" rx="26" fill="#fff" stroke="#C9CFDB"/>
+    <circle cx="90" cy="2102" r="18" fill="#1F2A44"/><text x="90" y="2108" fill="#fff" font-weight="800" text-anchor="middle" font-size="17">2</text>
+    <text x="122" y="2109" font-size="19" fill="#1F2A44" font-weight="700">要素に分ける</text>
+    <text x="330" y="2108" fill="#555E70">登場する部品・変数は何か</text>
+
+    <rect x="60" y="2142" width="620" height="52" rx="26" fill="#FFF1E6" stroke="#E07A3F"/>
+    <circle cx="90" cy="2168" r="18" fill="#E07A3F"/><text x="90" y="2174" fill="#fff" font-weight="800" text-anchor="middle" font-size="17">3</text>
+    <text x="122" y="2175" font-size="19" fill="#1F2A44" font-weight="700">つながりを仮定</text>
+    <text x="330" y="2174" fill="#555E70">何が何に影響するか（因果）</text>
+
+    <rect x="60" y="2208" width="620" height="52" rx="26" fill="#FFF1E6" stroke="#E07A3F"/>
+    <circle cx="90" cy="2234" r="18" fill="#E07A3F"/><text x="90" y="2240" fill="#fff" font-weight="800" text-anchor="middle" font-size="17">4</text>
+    <text x="122" y="2241" font-size="19" fill="#1F2A44" font-weight="700">頭の中で動かす</text>
+    <text x="330" y="2240" fill="#555E70">結果を予測してから実行する</text>
+
+    <rect x="60" y="2274" width="620" height="52" rx="26" fill="#FFF1E6" stroke="#E07A3F"/>
+    <circle cx="90" cy="2300" r="18" fill="#E07A3F"/><text x="90" y="2306" fill="#fff" font-weight="800" text-anchor="middle" font-size="17">5</text>
+    <text x="122" y="2307" font-size="19" fill="#1F2A44" font-weight="700">現実と照合する</text>
+    <text x="330" y="2306" fill="#555E70">合えば強化、ズレたら修正</text>
+
+    <rect x="60" y="2340" width="620" height="52" rx="26" fill="#1F2A44"/>
+    <circle cx="90" cy="2366" r="18" fill="#F2B84B"/><text x="90" y="2372" fill="#1F2A44" font-weight="800" text-anchor="middle" font-size="17">6</text>
+    <text x="122" y="2373" font-size="19" fill="#fff" font-weight="700">使い込んで自動化</text>
+    <text x="330" y="2372" fill="#D6DCE8">考えなくても使える「型」になる</text>
+  </g>
+
+  <path d="M 686 2300 C 790 2300, 790 2168, 690 2168" fill="none" stroke="#E07A3F" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="822" y="2226" font-size="15" fill="#E07A3F" font-weight="700" text-anchor="middle">ズレたら</text>
+  <text x="822" y="2248" font-size="15" fill="#E07A3F" font-weight="700" text-anchor="middle">③へ戻る</text>
+
+  <text x="60" y="2428" font-size="16" fill="#555E70">③〜⑤のループが核心。ピアジェの言う「同化」（今のモデルで理解する）と</text>
+  <text x="60" y="2454" font-size="16" fill="#555E70">「調節」（モデル自体を作り替える）を何度も繰り返して精度が上がる。</text>
+
+  <!-- ===== 05 Time ===== -->
+  <circle cx="78" cy="2532" r="20" fill="#E07A3F"/>
+  <text x="78" y="2539" font-size="18" fill="#fff" font-weight="800" text-anchor="middle">05</text>
+  <text x="110" y="2541" font-size="28" fill="#1F2A44" font-weight="800">かかる時間の目安</text>
+  <text x="60" y="2578" font-size="17" fill="#555E70">決まった時間はない。対象の複雑さと「予測→修正」の回数で決まる</text>
+
+  <g font-size="17">
+    <text x="60" y="2624" fill="#1F2A44" font-weight="700">単純な道具・アプリ</text>
+    <rect x="270" y="2600" width="60" height="34" rx="6" fill="#F2B84B"/>
+    <text x="342" y="2623" fill="#1F2A44" font-size="16">数分〜数時間</text>
+
+    <text x="60" y="2682" fill="#1F2A44" font-weight="700">新しい仕事・業務</text>
+    <rect x="270" y="2658" width="180" height="34" rx="6" fill="#EFA05E"/>
+    <text x="462" y="2681" fill="#1F2A44" font-size="16">数週間〜数か月</text>
+
+    <text x="60" y="2740" fill="#1F2A44" font-weight="700">専門分野で一人前</text>
+    <rect x="270" y="2716" width="300" height="34" rx="6" fill="#E07A3F"/>
+    <text x="582" y="2739" fill="#1F2A44" font-size="16">1〜数年</text>
+
+    <text x="60" y="2798" fill="#1F2A44" font-weight="700">熟達者（達人）</text>
+    <rect x="270" y="2774" width="420" height="34" rx="6" fill="#1F2A44"/>
+    <text x="702" y="2797" fill="#1F2A44" font-size="16" font-weight="700">約10年〜</text>
+  </g>
+
+  <text x="60" y="2858" font-size="17" fill="#1F2A44" font-weight="700">熟達の5段階（ドレイファス・モデル, 1980）</text>
+  <g font-size="16" font-weight="700" text-anchor="middle">
+    <path d="M60,2875 H202 L220,2900 L202,2925 H60 Z" fill="#F7DCC4"/>
+    <text x="136" y="2906" fill="#1F2A44">初心者</text>
+    <path d="M216,2875 H358 L376,2900 L358,2925 H216 L234,2900 Z" fill="#F2BE92"/>
+    <text x="298" y="2906" fill="#1F2A44">中級者</text>
+    <path d="M372,2875 H514 L532,2900 L514,2925 H372 L390,2900 Z" fill="#EA9A5E"/>
+    <text x="454" y="2906" fill="#1F2A44">一人前</text>
+    <path d="M528,2875 H670 L688,2900 L670,2925 H528 L546,2900 Z" fill="#E07A3F"/>
+    <text x="610" y="2906" fill="#fff">上級者</text>
+    <path d="M684,2875 H840 V2925 H684 L702,2900 Z" fill="#1F2A44"/>
+    <text x="768" y="2906" fill="#fff">エキスパート</text>
+  </g>
+  <line x1="200" y1="2950" x2="700" y2="2950" stroke="#8A93A6" stroke-width="2" marker-end="url(#arrg)"/>
+  <text x="60" y="2955" font-size="14" fill="#555E70">ルール頼み</text>
+  <text x="840" y="2955" font-size="14" fill="#555E70" text-anchor="end">直感で全体をつかむ</text>
+  <text x="60" y="2992" font-size="14" fill="#8A93A6">※「10年ルール」はサイモン＆チェイス（1973）やエリクソンの熟達研究による経験則</text>
+
+  <!-- ===== Footer tips ===== -->
+  <rect x="0" y="3030" width="900" height="190" fill="#1F2A44"/>
+  <text x="60" y="3080" font-size="24" fill="#F2B84B" font-weight="800">速く作るコツ</text>
+  <text x="60" y="3122" font-size="18" fill="#fff">●  先に予測してから確かめる（外れた所が一番の学び）</text>
+  <text x="60" y="3156" font-size="18" fill="#fff">●  人に説明してみる（説明できない所がモデルの穴）</text>
+  <text x="60" y="3190" font-size="18" fill="#fff">●  図に描く／ひとつでなく複数のモデルを持つ</text>
+</svg>
