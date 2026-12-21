@@ -21,6 +21,44 @@ description: "休息について本を読み、自分でも実験してわかっ
 
 だから、ラジオボタンの選択を頻繁に切り替えることが、脳の疲労回復にとても役立つようだ。つまり、**考える内容や使う脳の部位を、意図的にどんどん変化させる**ということである。
 
+実際にラジオボタンで試してみてほしい。1つ選ぶと、前に選んでいたものは自動的に外れる。今この瞬間の自分は、どれを選んでいるだろうか。
+
+<style>
+.rb-box{margin:1.5em 0;padding:14px 16px;border:1px solid #ddd;border-radius:8px;background:#FAF7F0}
+.rb-box fieldset{border:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 20px}
+.rb-box legend{font-weight:700;margin-bottom:8px;padding:0}
+.rb-box label{cursor:pointer;font-size:1.05em}
+.rb-box input{margin-right:6px}
+.rb-hint{margin:12px 0 0;min-height:1.6em;color:#1F2A44}
+</style>
+
+<div class="rb-box">
+<fieldset>
+<legend>いま、心と体はどこにある？</legend>
+<label><input type="radio" name="rb-mode" value="meal">食事</label>
+<label><input type="radio" name="rb-mode" value="work">仕事</label>
+<label><input type="radio" name="rb-mode" value="talk">会話</label>
+<label><input type="radio" name="rb-mode" value="exercise">運動</label>
+</fieldset>
+<p class="rb-hint" id="rb-hint" aria-live="polite">どれか1つを選んでみてください。</p>
+</div>
+
+<script>
+(function(){
+  var hints={
+    meal:"味、見た目、匂い、香りに100%集中する。スマホは置いておこう。",
+    work:"仕事の時間は、仕事に100%集中する。強火でお湯を沸かす。",
+    talk:"目の前の人に100%注意を向ける。友情や家族とのつながりを保つ時間。",
+    exercise:"体の感覚に集中する。仕事とは違う脳の部位を使える。"
+  };
+  var out=document.getElementById("rb-hint");
+  var radios=document.querySelectorAll('input[name="rb-mode"]');
+  for(var i=0;i<radios.length;i++){
+    radios[i].addEventListener("change",function(e){out.textContent=hints[e.target.value];});
+  }
+})();
+</script>
+
 ## 心と体のラジオボタンを一致させる
 
 この切り替えで重要なのは、**心と体を連動させる**ことだ。体はここにいるのに、心はここにいない、という状態は避けたい。
